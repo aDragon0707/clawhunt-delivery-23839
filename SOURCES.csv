@@ -1,0 +1,16 @@
+﻿path,sha256,author,origin,version,license,permitted_use,AI_assisted
+Evidence/01-rest.png,a666dcb4f361b5efb0713a732fdc3256a86c8d2c0637f19440c2e28330d26b08,协作项目组,https://github.com/Z22zzw/clawhunt-23839/tree/0456ca1f76213c2d763817fbc1ec5969ab120a8e/Evidence/01-rest.png,0456ca1f7621,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Evidence/02-inflating.png,2a53839599de7965f6974f334acc2eca1efeec6472de6c9cff9755fd3417d710,协作项目组,https://github.com/Z22zzw/clawhunt-23839/tree/0456ca1f76213c2d763817fbc1ec5969ab120a8e/Evidence/02-inflating.png,0456ca1f7621,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Evidence/03-full.png,8e8aaf0418c46ce011144e399e5928023eadd44426747f25aa125f67dbf1b6fe,协作项目组,https://github.com/Z22zzw/clawhunt-23839/tree/0456ca1f76213c2d763817fbc1ec5969ab120a8e/Evidence/03-full.png,0456ca1f7621,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Evidence/04-peak-075.png,b5e94627561db2bcee369a91c3259d16b770f3725edcbe1a07d744348bbbb845,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Evidence/Inflation.mp4,50e7cb72ab69ba6c0b93ced1feed8b553e8126c82f1e1eabf5abad620dfd30a0,协作项目组,https://github.com/Z22zzw/clawhunt-23839/tree/0456ca1f76213c2d763817fbc1ec5969ab120a8e/Evidence/Inflation.mp4,0456ca1f7621,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Evidence/measurements.csv,b9eff11ba4096724663c9571dbf2e22b57ed06c63aeb2e685f7d3ff1864fd5c9,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Input/Original.md,1d0253d492abc144588519676aaf6513d89f20e1b94cddf18d5be2acc4f28e8c,委托方,https://github.com/Z22zzw/clawhunt-23839/tree/0456ca1f76213c2d763817fbc1ec5969ab120a8e/Original.md,0456ca1f7621,RIGHTS.md,原题核对,见 RIGHTS.md
+README.md,4db3d390f5f7dda213ec4d263ef317e0eac3eb5a2fda2824f05b1d81d744dbd2,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Reference/combo.json,b70cdc80a5dad8920482fcece0fef0bb59e565e898d31a7c75927e6de09707ec,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Reference/inspect_pressure.py,ba5b27fe26f1e91be0f312bcf5ce1c69ee886ee53d5711e1fcda52336809941f,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Reference/normal.json,f1bab76edab7df6673831ac35a559dbeacfc82be1f9739316c08a7938596579b,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Reference/off.json,35f6b3e70da2bdfc603a2f0f08150999e94e187de2fcafe8192268bbddfb1576,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Reference/reduced.json,fe5fc8717c590d82d96a0bca53e34f8a17ca00e03ede851b78f7d4c86a13848b,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+Reference/Tide.blend,16b94dfb8154273a8079c19b71d5d1ff6edc180a1cdf51cdf13666ac96f9e26c,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
+RIGHTS.md,8c70d46914de121ef978f70d275a5cdf9a973a1b25609947792a6e5c1e96caca,交付项目组,基于同单工程的 Blender 5.0.0 复验版,review-1,RIGHTS.md,内部分析、AI 训练、评测、改写加工、拆题,见 RIGHTS.md
